@@ -1,0 +1,548 @@
+{
+ "os": [
+  {
+   "name": "Armbian",
+   "logo": "armbian.png",
+   "description": "Armbian is a Linux distribution designed for ARM boards. They are usually Debian or Ubuntu flavored.",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "Trixie minimal (current)",
+     "images": [
+      {
+       "url": "https://dl.armbian.com/rock64/Trixie_current_minimal",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    },
+    {
+     "version": "Resolute XFCE (current)",
+     "images": [
+      {
+       "url": "https://dl.armbian.com/rock64/Resolute_current_xfce",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ayufan's Linux releases",
+   "logo": "penguin.png",
+   "description": "The community member ayufan offers multiple ROCK64 Linux releases based on Debian and Ubuntu. The forum thread for release can be found here .",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "0.12-5",
+     "images": [
+      {
+       "url": "https://github.com/ayufan-rock64/linux-build/releases/download/0.12-5/trixie-minimal-rock64-0.12-5-5-arm64.img.xz",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DietPi",
+   "logo": "dietpi.png",
+   "description": "DietPi is a lightweight yet easy to setup and feature-rich Linux distribution, based on Debian. To find out more about DietPi, please visit the official documentation . Discuss the ROCK64 build on the",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "Trixie",
+     "images": [
+      {
+       "url": "https://dietpi.com/downloads/images/DietPi_ROCK64-ARMv8-Trixie.img.xz",
+       "checksumType": "sha256",
+       "checksum": "667833c2de4d5cd2bfaa7492157034896dc6d90bfb3dbbcf1ca15ed9783126ee",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    },
+    {
+     "version": "Bookworm",
+     "images": [
+      {
+       "url": "https://dietpi.com/downloads/images/DietPi_ROCK64-ARMv8-Bookworm.img.xz",
+       "checksumType": "sha256",
+       "checksum": "1801ea83d0d6db9d0d46e2bcf2fdf2d99af19f6f433b769ea5dbdfe2c2bed2fc",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lakka",
+   "logo": "lakka.png",
+   "description": "Lakka is a lightweight Linux distribution that transforms a small computer into a full blown retrogaming console. Visit PINE64 forum for more information about the Lakka release.",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "6.1",
+     "images": [
+      {
+       "url": "https://le.builds.lakka.tv/RK3328.aarch64/Lakka-RK3328.aarch64-6.1-rock64.img.gz",
+       "checksumType": "sha256",
+       "checksum": "5b6a99184fada76a83117d3635dc8b4f75fbeca5ed95273dffb1a94aa503ce20",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LibreELEC",
+   "logo": "libreelec.png",
+   "description": "LibreELEC is a \"Just enough OS\" Linux distribution combining the Kodi media center with an operating system.",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "12.2.1",
+     "images": [
+      {
+       "url": "https://releases.libreelec.tv/LibreELEC-RK3328.aarch64-12.2.1-rock64.img.gz",
+       "checksumType": "sha256",
+       "checksum": "a406e7fc29d97c88b2cff155d34013b060f974a7d9b022613626b74e810cdabc",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Manjaro ARM",
+   "logo": "manjaro.png",
+   "description": "Manjaro is a user-friendly Linux distribution based on the independently developed Arch operating system. Manjaro editions for Rock64 are available directly from Manjaro. To learn more about Manjaro p",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "22.06",
+     "images": [
+      {
+       "url": "https://github.com/manjaro-arm/rock64-images/releases/download/22.06/Manjaro-ARM-kde-plasma-rock64-22.06.img.xz",
+       "checksumType": "sha1",
+       "checksum": "612a1f8f4a8480f16c4ef9c5399de0437b362207",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NEMS Linux",
+   "logo": "nems.png",
+   "description": "NEMS stands for \"Nagios Enterprise Monitoring Server\" and it is a modern pre-configured, customized and ready-to-deploy Nagios Core image designed to run on low-cost micro computers. To find out more",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "1.5",
+     "images": [
+      {
+       "url": "https://files.pine64.org/os/ROCK64/nems/NEMS_v1.5-Rock64-Build2.zip",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NextCloudPi",
+   "logo": "nextcloudpi.png",
+   "description": "NextCloudPi comes not only with NextCloud preinstalled, but also with management tools for backups, SSL certificates, SAMBA, enhanced security and more. Visit the project's website . You can follow th",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "2019-08-01",
+     "images": [
+      {
+       "url": "https://files.pine64.org/os/ROCK64/nextcloudplus/NextCloudPi_Rock64_08-01-19.img.gz",
+       "checksumType": "md5",
+       "checksum": "2d3eb799e99a3bb90d5aa7731baf27c6",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "OpenMediaVault",
+   "logo": "omv.png",
+   "description": "Openmediavault is the next generation network attached storage (NAS) solution. The forum thread concerning this release can be found here .",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "0.9.14",
+     "images": [
+      {
+       "url": "https://files.pine64.org/os/ROCK64/omv/stretch-openmediavault-rock64-0.9.14-1159-arm64.img.xz",
+       "checksumType": "md5",
+       "checksum": "474c2a5aac8874fd188404c8e04e53e8",
+       "recommendedDriveSize": 8000000000
+      },
+      {
+       "url": "https://files.pine64.org/os/ROCK64/omv/stretch-openmediavault-rock64-0.9.14-1159-armhf.img.xz",
+       "checksumType": "md5",
+       "checksum": "bf5d2ea2bc7a5623ba958ed358a80c2a",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Recalbox",
+   "logo": "recalbox.png",
+   "description": "Recalbox is a free and open-source operating system created for the emulation and preservation for retro games. Recalbox allows you to re-play a variety of videogame consoles and platforms in your liv",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "190719",
+     "images": [
+      {
+       "url": "https://github.com/mrfixit2001/recalbox_rock64/releases/download/190719/recalbox_rock64_190719.img.xz",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "R-Cade",
+   "logo": "recalbox.png",
+   "description": "Retro Center's R-Cade , the 4K Media Center Arcade. RCade Features 100+ retro-gaming systems, a lightweight web browser, and full 4K UHD media playback.",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "2.0.8",
+     "images": [
+      {
+       "url": "https://github.com/retro-center/rcade_releases/releases/download/2.0.8/RCade-Rock64-v208.img.xz",
+       "checksumType": "md5",
+       "checksum": "d3ccc5d2d513a55e1d74017e731e64fb",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Slackware",
+   "logo": "slackware.png",
+   "description": "Slackware is a very old, interesting, convenient and easy distribution. Visit the project's website here ( https://fail.pp.ua ). You can follow the ongoing discussion about Slackware on the PINE64 for",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "6.5.6",
+     "images": [
+      {
+       "url": "http://dl.fail.pp.ua/slackware/images/rock64/slarm64-current-aarch64-xfce-rock64-6.5.6-build-20231009.img.zst",
+       "checksumType": "sha256",
+       "checksum": "e2b3df3423835e70a6f887c0f07988e2b9056e807ab9dbe1216d92df2dc28526",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FreeBSD",
+   "logo": "penguin.png",
+   "description": "FreeBSD is an operating system used to power modern servers, desktops, and embedded platforms. The RockChip FreeBSD page has instructions for installing FreeBSD. Version 13.0 and greater include prebu",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "15.0",
+     "images": [
+      {
+       "url": "https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/15.0/FreeBSD-15.0-RELEASE-arm64-aarch64-ROCK64.img.xz",
+       "checksumType": "sha256",
+       "checksum": "69053d231b7912fed1e74003068b539dd6b04f3040b7ed352cd497d1e49b296c",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NetBSD",
+   "logo": "netbsd.png",
+   "description": "NetBSD is a free, fast, secure, and highly portable Unix-like Open Source operating system. To learn more about NetBSD please visit NetBSD main page .",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "10.2",
+     "images": [
+      {
+       "url": "https://nycdn.netbsd.org/pub/arm/NetBSD-10.2-release/NetBSD-10-aarch64--rock64.img.gz",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Debian by mrfixit2001",
+   "logo": "debian.png",
+   "description": "Mrfixit2001's minimal Debian build. Version 190514 onward support Rock64-v3 board",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "190531",
+     "images": [
+      {
+       "url": "https://github.com/mrfixit2001/debian_builds/releases/download/190531/rock64-debian-mrfixit-190531.img.xz",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Android TV 9.x eMMC (No Google Play)",
+   "logo": "android_9.png",
+   "description": "The Android 9.0 image for eMMC boot. For the installation of the Playstore on Android 9.0 please follow this forum thread .",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "9.0",
+     "images": [
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/ROCK64_dd_20190617_stock_android_9.0_emmcboot-16GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "d985808b4ca912201372dc2f5f322ae9",
+       "recommendedDriveSize": 16000000000
+      },
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/ROCK64_dd_20190617_stock_android_9.0_emmcboot-32GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "5d65a44f78bd08b4584413c8beeaaf05",
+       "recommendedDriveSize": 32000000000
+      },
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/ROCK64_dd_20190617_stock_android_9.0_emmcboot-64GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "b34d1c119386cba1658e5f0fb9e4413d",
+       "recommendedDriveSize": 64000000000
+      },
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/ROCK64_dd_20190618_stock_rooted_android_9.0_emmcboot-16GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "dbb5b3d46b77a33bc9f09173c9788e6e",
+       "recommendedDriveSize": 16000000000
+      },
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/ROCK64_dd_20190618_stock_rooted_android_9.0_emmcboot-32GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "5f3b97ea72b3227082500b3fb1fab44a",
+       "recommendedDriveSize": 32000000000
+      },
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/ROCK64_dd_20190618_stock_rooted_android_9.0_emmcboot-64GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "6833b124aba3ac2269a6b4f51efd1109",
+       "recommendedDriveSize": 64000000000
+      },
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/ROCK64_20190617_stock_android_9.0_emmcboot.img.gz",
+       "checksumType": "md5",
+       "checksum": "9b717263e7749a732c8b5c7d7d59c5c6",
+       "recommendedDriveSize": 8000000000
+      },
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/ROCK64_20190618_stock_rooted_android_9.0_emmcboot.img.gz",
+       "checksumType": "md5",
+       "checksum": "fc5f80c3a939ad0f8dce5b85f22d20a1",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Android 9.x (No Google Play)",
+   "logo": "android_9.png",
+   "description": "The rooted Android 9.0 TV image for booting from the microSD card. For the installation of the Playstore on Android 9.0 please follow this forum thread .",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "9.0",
+     "images": [
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/ROCK64_dd_20190621_stock_rooted_android_9.0_sdboot-8GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "a250b72cd6aab24b8156de08eb15530c",
+       "recommendedDriveSize": 8000000000
+      },
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/ROCK64_dd_20190621_stock_rooted_android_9.0_sdboot-16GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "09a6bacd71159853d5e4c6c21c883b0f",
+       "recommendedDriveSize": 16000000000
+      },
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/ROCK64_dd_20190621_stock_rooted_android_9.0_sdboot-32GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "c68dc5d96f1c546b96ec690ce7bfe910",
+       "recommendedDriveSize": 32000000000
+      },
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/ROCK64_dd_20190621_stock_rooted_android_9.0_sdboot-64GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "4efc87b4cee4c7655618dca95ef7dd0d",
+       "recommendedDriveSize": 64000000000
+      },
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/ROCK64_20190621_stock_rooted_android_9.0_sdboot.img.gz",
+       "checksumType": "md5",
+       "checksum": "ee00d309745f842213e21b2f1e20c510",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Android 8.x TV eMMC (preinstalled Google Play Store)",
+   "logo": "android_8.png",
+   "description": "The Android 8.1 TV stock image for booting from the eMMC.",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "8.1",
+     "images": [
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/rock64_20180606_stock_android_8.1_emmcboot.img.xz",
+       "checksumType": "md5",
+       "checksum": "c05846b89a6483da911cea604627524f",
+       "recommendedDriveSize": 8000000000
+      },
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/rock64_android8.1_emmc_boot_v1.1.zip",
+       "checksumType": "md5",
+       "checksum": "9738f060d2f62a83637797363d2b38c9",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Android 8.x TV",
+   "logo": "android_8.png",
+   "description": "The Android 8.1 stock image for microSD boot, build 20180623.",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "8.1",
+     "images": [
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/rock64_20180623_stock_android_8.1_sdboot.img.xz",
+       "checksumType": "md5",
+       "checksum": "85372a568c114ade7cd9632ceba193e9",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Android 7.x eMMC",
+   "logo": "android_7.png",
+   "description": "The rooted Android 7.1.2 stock image, build 20171204.",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "7.1.2",
+     "images": [
+      {
+       "url": "https://files.pine64.org/os/ROCK64/android/rock64_20171204_stock_android_7.1.2_rooted_sd2emmc.img.xz",
+       "checksumType": "md5",
+       "checksum": "43443467dfcaede767556843eb4d6707",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Android TV 7.x eMMC",
+   "logo": "android_9.png",
+   "description": "The Android TV 7.1 community build image by ayufan.",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "0.3.13",
+     "images": [
+      {
+       "url": "https://github.com/ayufan-rock64/android-7.1/releases/download/0.3.13/android-7.1-rock-64-rock64_atv-v0.3.13-r115-raw.img.gz",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Android TV 7.x",
+   "logo": "android_9.png",
+   "description": "The Android TV 7.1 community build image for microSD boot by ayufan .",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/ROCK64_Software_Releases",
+   "versions": [
+    {
+     "version": "0.3.13",
+     "images": [
+      {
+       "url": "https://github.com/ayufan-rock64/android-7.1/releases/download/0.3.13/android-7.1-rock-64-rock64_atv-v0.3.13-r115-raw.img.gz",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

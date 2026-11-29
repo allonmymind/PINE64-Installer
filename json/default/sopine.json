@@ -1,0 +1,84 @@
+{
+ "os": [
+  {
+   "name": "Armbian",
+   "logo": "armbian.png",
+   "description": "Armbian is a Linux distribution designed for ARM boards. They are usually Debian or Ubuntu flavored.",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/SOPINE_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/SOPINE_Software_Releases",
+   "versions": [
+    {
+     "version": "23.11.1",
+     "images": [
+      {
+       "url": "https://armbian.hosthatch.com/archive/pine64so/archive/Armbian_23.11.1_Pine64so_bookworm_current_6.1.63.img.xz",
+       "checksumType": "sha256",
+       "checksum": "10e261609158bf47b43d014994c85151a721a1cc01575fa5df71deccd98bf686",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FreedomBox",
+   "logo": "freedombox.png",
+   "description": "FreedomBox is a private server for non-experts: it lets you install and configure server applications with only a few clicks. For more information about FreedomBox, please visit http://www.freedombox.",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/SOPINE_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/SOPINE_Software_Releases",
+   "versions": [
+    {
+     "version": "Trixie (stable)",
+     "images": [
+      {
+       "url": "https://ftp.freedombox.org/pub/freedombox/hardware/pine64-lts/stable/freedombox-trixie_pine64-lts-arm64.img.xz",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NetBSD",
+   "logo": "netbsd.png",
+   "description": "NetBSD is a free, fast, secure, and highly portable Unix-like Open Source operating system. To learn more about NetBSD please visit NetBSD main page .",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/SOPINE_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/SOPINE_Software_Releases",
+   "versions": [
+    {
+     "version": "10.2",
+     "images": [
+      {
+       "url": "https://nycdn.netbsd.org/pub/arm/NetBSD-10.2-release/NetBSD-10-aarch64--sopine-baseboard.img.gz",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "OpenWRT",
+   "logo": "OpenWrt.png",
+   "description": "OpenWRT community build for microSD boot. The OpenWrt Project is a Linux operating system targeting embedded devices.",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/SOPINE_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/SOPINE_Software_Releases",
+   "versions": [
+    {
+     "version": "25.12.6",
+     "images": [
+      {
+       "url": "https://downloads.openwrt.org/releases/25.12.6/targets/sunxi/cortexa53/openwrt-25.12.6-sunxi-cortexa53-pine64_sopine-baseboard-squashfs-sdcard.img.gz",
+       "checksumType": "sha256",
+       "checksum": "936d7d00945be77170f4e84a0dadb532ba9582541ec5a46ddcf92e22fac87d89",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

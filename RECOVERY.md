@@ -62,3 +62,25 @@
 | PINEBOOK | Manjaro KDE ARM Community Build Image (Pinebook microSD) | 22.06 | Manjaro-ARM-kde-pinebook-19.02.img.xz | CURRENT | https://github.com/manjaro-arm/pinebook-images/releases/download/22.06/Manjaro-ARM-kde-plasma-pinebook-22.06.img.xz — Manjaro ARM's official pinebook-images GitHub repo; 22.06 is its final release for the original Pinebook. Range GET 206, xz magic (redirects to release-assets.githubusercontent.com). |
 | PINEBOOK | Manjaro LXQT ARM Community Build Image (Pinebook microSD) | 19.02 | Manjaro-ARM-lxqt-pinebook-19.02.img.xz | DROPPED | The LXQt edition was discontinued before Manjaro ARM moved to GitHub releases (no lxqt asset in any manjaro-arm/pinebook-images release, checked 21.02-22.06); the 19.02 file was OSDN-only and OSDN storage no longer serves it. |
 | PINEBOOK | NetBSD Community Build Image (Pinebook microSD) | 10.2 | NetBSD-evbarm-aarch64-201811111550Z-pinebook.img.gz | CURRENT | https://nycdn.netbsd.org/pub/arm/NetBSD-10.2-release/NetBSD-10-aarch64--pinebook.img.gz — NetBSD arm port's official build tree on nycdn.netbsd.org (linked from armbsd.org) still publishes a Pinebook-specific image; range GET 206, gzip magic. |
+
+## Reconstructed boards (2026-11-29)
+
+The original catalog JSONs for ROCK64, SOPINE, PINE A64 (512MB) and PINE A64+ LCD were never archived anywhere. They were rebuilt from the boards' official wiki Software Releases pages; every image URL was verified with a live range-GET (Wayback copies used where the original file is gone but a real capture exists). The 512MB and LCD boards share the Pine A64 family image set from that page.
+
+- rock64: 22 entries, 37 images
+- sopine: 4 entries, 4 images
+- pine_a64: 9 entries, 12 images
+
+Sections dropped during reconstruction:
+
+- rock64 / AOSC: AOSC publishes no ROCK64-specific image (downloads page lists only generic aarch64 builds).
+- rock64 / Arch Linux ARM: Install uses the generic ArchLinuxARM-aarch64 rootfs tarball plus separate bootloader files; no board-specific image file exists.
+- rock64 / Debian: Debian only offers two-part concatenable netboot installer pieces (firmware + partition images), not a single flashable board image.
+- rock64 / OpenBSD: Section links only to build instructions (krjdev/rock64_openbsd, now gone); no prebuilt ROCK64 image is published.
+- sopine / AOSC: AOSC publishes no SOPine-specific image (downloads page lists only generic aarch64 builds).
+- sopine / LibreELEC: LibreELEC publishes no SOPine device image; its A64/Allwinner builds cover pine64, pine64-plus and pine64-lts only.
+- sopine / NEMS Linux: NEMS_v1.5-SOPine-Build1.zip was removed from files.pine64.org and has no Wayback capture of the file; only a torrent-seed page remains.
+- sopine / OpenEmbedded: OpenEmbedded is a build framework (meta-pine64 layer); it publishes no prebuilt SOPine image.
+- pine_a64 / AOSC: AOSC publishes no Pine A64-specific image (downloads page lists only generic aarch64 builds).
+- pine_a64 / Arch Linux ARM: Install uses the generic ArchLinuxARM-aarch64 rootfs tarball plus separate bootloader files; no board-specific image file exists.
+- pine_a64 / Debian: Debian only offers two-part concatenable netboot installer pieces (firmware + partition images), not a single flashable board image.

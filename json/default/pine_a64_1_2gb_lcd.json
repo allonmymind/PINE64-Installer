@@ -1,0 +1,209 @@
+{
+ "os": [
+  {
+   "name": "Armbian",
+   "logo": "armbian.png",
+   "description": "Armbian is a Linux distribution designed for ARM boards. They are usually Debian or Ubuntu flavored.",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "versions": [
+    {
+     "version": "Trixie minimal (current)",
+     "images": [
+      {
+       "url": "https://dl.armbian.com/pine64/Trixie_current_minimal",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    },
+    {
+     "version": "Resolute XFCE (current)",
+     "images": [
+      {
+       "url": "https://dl.armbian.com/pine64/Resolute_current_xfce",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DietPi",
+   "logo": "dietpi.png",
+   "description": "DietPi is a lightweight yet easy to setup and feature-rich Linux distribution, based on Debian. To find out more about DietPi, please visit the official documentation . Discuss the PINE A64 build on t",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "versions": [
+    {
+     "version": "Trixie",
+     "images": [
+      {
+       "url": "https://dietpi.com/downloads/images/DietPi_PINEA64-ARMv8-Trixie.img.xz",
+       "checksumType": "sha256",
+       "checksum": "22dc19bad5045a8f16f296f87446c8d39406c81a44623037c33bbab5adb142b9",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    },
+    {
+     "version": "Bookworm",
+     "images": [
+      {
+       "url": "https://dietpi.com/downloads/images/DietPi_PINEA64-ARMv8-Bookworm.img.xz",
+       "checksumType": "sha256",
+       "checksum": "39a015a06b5ca4dd4d9cdf20f2b224e3c961f973b8551988b91fb9edcb73d21b",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FreedomBox",
+   "logo": "freedombox.png",
+   "description": "FreedomBox is a private server for non-experts: it lets you install and configure server applications with only a few clicks. For more information about FreedomBox, please visit http://www.freedombox.",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "versions": [
+    {
+     "version": "Trixie (stable)",
+     "images": [
+      {
+       "url": "https://ftp.freedombox.org/pub/freedombox/hardware/pine64-plus/stable/freedombox-trixie_pine64-plus-arm64.img.xz",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LibreELEC",
+   "logo": "libreelec.png",
+   "description": "LibreELEC is a \"Just enough OS\" Linux distribution combining the Kodi media center with an operating system.",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "versions": [
+    {
+     "version": "12.2.1",
+     "images": [
+      {
+       "url": "https://releases.libreelec.tv/LibreELEC-A64.aarch64-12.2.1-pine64-plus.img.gz",
+       "checksumType": "sha256",
+       "checksum": "16b293aafffcd25c9d5e7e451cddad4dd55dba5af53f09f6cbd488d13655bfdc",
+       "recommendedDriveSize": 8000000000
+      },
+      {
+       "url": "https://releases.libreelec.tv/LibreELEC-A64.aarch64-12.2.1-pine64.img.gz",
+       "checksumType": "sha256",
+       "checksum": "1a8943287aa82e075e46bccb070f01a3ef81a120f5b3b091df2242c863122927",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "motionEyeOS",
+   "logo": "motioneyeos.png",
+   "description": "motionEyeOS is a Linux distribution that turns a single-board computer into a video surveillance system. The OS is based on BuildRoot and uses motion as a backend and motionEye for the frontend. Visit",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "versions": [
+    {
+     "version": "20200606",
+     "images": [
+      {
+       "url": "https://github.com/motioneye-project/motioneyeos/releases/download/20200606/motioneyeos-pine64-20200606.img.xz",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NEMS Linux",
+   "logo": "nems.png",
+   "description": "NEMS stands for \"Nagios Enterprise Monitoring Server\" and it is a modern pre-configured, customized and ready-to-deploy Nagios Core image designed to run on low-cost micro computers. To find out more",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "versions": [
+    {
+     "version": "1.5",
+     "images": [
+      {
+       "url": "https://files.pine64.org/os/pine-a64/nems/NEMS_v1.5-Pine64-Build1.zip",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "openSUSE",
+   "logo": "opensuse.png",
+   "description": "openSUSE is a free and open source RPM-based Linux distribution developed by the openSUSE project. More details can be found under https://en.opensuse.org/HCL:Pine64 .",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "versions": [
+    {
+     "version": "Tumbleweed JeOS",
+     "images": [
+      {
+       "url": "https://download.opensuse.org/repositories/devel:/ARM:/Factory:/Contrib:/Pine64/images/openSUSE-Tumbleweed-ARM-JeOS-pine64.aarch64.raw.xz",
+       "checksumType": "sha256",
+       "checksum": "a382c5120fcb690138f61be3865fa8856434097a1639801bea1da3026c92bb09",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "OpenWRT",
+   "logo": "OpenWrt.png",
+   "description": "The OpenWrt Project is a Linux operating system targeting embedded devices.",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "versions": [
+    {
+     "version": "25.12.6",
+     "images": [
+      {
+       "url": "https://downloads.openwrt.org/releases/25.12.6/targets/sunxi/cortexa53/openwrt-25.12.6-sunxi-cortexa53-pine64_pine64-plus-squashfs-sdcard.img.gz",
+       "checksumType": "sha256",
+       "checksum": "da109d53368ff0d0f0219f532690d16f8138e6087851975592b4da698334b62c",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NetBSD",
+   "logo": "netbsd.png",
+   "description": "NetBSD is a free, fast, secure, and highly portable Unix-like Open Source operating system. To learn more about NetBSD please visit NetBSD main page .",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "releaseNotesUrl": "https://wiki.pine64.org/wiki/Pine_A64_Software_Releases",
+   "versions": [
+    {
+     "version": "10.2",
+     "images": [
+      {
+       "url": "https://nycdn.netbsd.org/pub/arm/NetBSD-10.2-release/NetBSD-10-aarch64--pine64.img.gz",
+       "recommendedDriveSize": 8000000000
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

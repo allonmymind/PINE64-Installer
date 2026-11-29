@@ -1,12 +1,28 @@
 {
  "boards": [
   {
+   "name": "PINEBOOK",
+   "os": "default/pinebook.json"
+  },
+  {
+   "name": "ROCK64",
+   "os": "default/rock64.json"
+  },
+  {
+   "name": "PINE A64-LTS / SOPINE",
+   "os": "default/sopine.json"
+  },
+  {
    "name": "PINE A64+ (1GB/2GB)",
    "os": "default/pine_a64_1_2gb.json"
   },
   {
-   "name": "PINEBOOK",
-   "os": "default/pinebook.json"
+   "name": "PINE A64+ (1GB/2GB) For LCD Panel",
+   "os": "default/pine_a64_1_2gb_lcd.json"
+  },
+  {
+   "name": "PINE A64 (512MB)",
+   "os": "default/pine_a64_512mb.json"
   }
  ]
 }
