@@ -1,0 +1,8 @@
+{
+ "mirrors": [
+  {
+   "name": "Restored catalog (GitHub Pages)",
+   "os": "default/boards.json"
+  }
+ ]
+}

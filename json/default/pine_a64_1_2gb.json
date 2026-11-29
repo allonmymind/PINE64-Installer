@@ -1,0 +1,372 @@
+{
+ "os": [
+  {
+   "name": "Armbian Debian Buster Desktop",
+   "logo": "armbian.png",
+   "description": "Armbian Debian Buster Desktop using mainline kernel",
+   "instructions": "Username: root\nPassword: 1234",
+   "instructionsUrl": "https://wiki.pine64.org/index.php/Pine_A64_Software_Release#Armbian_Buster_for_Desktop_Usage",
+   "releaseNotesUrl": "https://wiki.pine64.org/index.php/Pine_A64_Software_Release#Armbian_Buster_for_Desktop_Usage",
+   "versions": [
+    {
+     "version": "Trixie (Debian) current minimal, Armbian 26.x",
+     "images": [
+      {
+       "url": "https://dl.armbian.com/pine64/Trixie_current_minimal",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Armbian Ubuntu Bionic Desktop",
+   "logo": "armbian.png",
+   "description": "Armbian Ubuntu Bionic Desktop using mainline kernel",
+   "instructions": "Username: root\nPassword: 1234",
+   "instructionsUrl": "https://wiki.pine64.org/index.php/Pine_A64_Software_Release#Armbian_Bionic_for_Desktop_Usage",
+   "releaseNotesUrl": "https://wiki.pine64.org/index.php/Pine_A64_Software_Release#Armbian_Bionic_for_Desktop_Usage",
+   "versions": [
+    {
+     "version": "Resolute (Ubuntu) current xfce desktop, Armbian 26.x",
+     "images": [
+      {
+       "url": "https://dl.armbian.com/pine64/Resolute_current_xfce",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Arch Linux mainline XFCE",
+   "logo": "archlinux.png",
+   "description": "Arch Linux mainline with XFCE GUI by anarsoul",
+   "instructions": "Username: alarm\nPassword: alarm\n\nUsername: root\nPassword: root",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#Arch_Linux_mainline_XFCE",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#Arch_Linux_mainline_XFCE",
+   "versions": [
+    {
+     "version": "20190112",
+     "images": [
+      {
+       "url": "https://github.com/anarsoul/linux-build/releases/download/20190112/archlinux-xfce-pine64-20190112.img.xz",
+       "checksumType": "md5",
+       "checksum": "57A03B8890FC31A1B5C8DE0417BB5A65",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FreedomBox",
+   "logo": "FreedomBox.jpg",
+   "description": "This is a headless build, not HDMI output.",
+   "instructions": "Please plug-in Ethernet cable first before initial power up. After power up for 10 minutes, using browser and type in http://fredombox.local to setup.\n Browser may warms for unsecure site and please proceed with exception.",
+   "instructionsUrl": "https://wiki.pine64.org/index.php/Pine_A64_Software_Release#FreedomBox",
+   "releaseNotesUrl": "https://wiki.pine64.org/index.php/Pine_A64_Software_Release#FreedomBox",
+   "versions": [
+    {
+     "version": "trixie (current stable)",
+     "images": [
+      {
+       "url": "https://ftp.freedombox.org/pub/freedombox/hardware/pine64-plus/stable/freedombox-trixie_pine64-plus-arm64.img.xz",
+       "recommendedDriveSize": 7700000000,
+       "checksumType": "sha256",
+       "checksum": "0066b8faa5618ee310690fbe184103713117daf34289d9811e6e35a4c406e26d"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Android 7.1",
+   "logo": "android_7.png",
+   "description": "Android 7.1 Community Image Release, Special thanks to ayufan contribution",
+   "instructions": "On 1st boot, it might take around 5 minutes to initialized.",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#Android_7.x",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#Android_7.x",
+   "versions": [
+    {
+     "version": "v0.3.10-r66",
+     "images": [
+      {
+       "url": "https://github.com/ayufan-pine64/android-7.1/releases/download/0.3.10/android-7.1-pine-a64-v0.3.10-r66.img.gz",
+       "checksumType": "md5",
+       "checksum": "b7c4d888473126d99b64c53e69e0fbfd",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Android 7.1 TV",
+   "logo": "android_7.png",
+   "description": "Android 7.1 TV Community Image Release, Special thanks to ayufan contribution",
+   "instructions": "On 1st boot, it might take around 5 minutes to initialized.",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#Android_7.x",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#Android_7.x",
+   "versions": [
+    {
+     "version": "v0.3.10-r66",
+     "images": [
+      {
+       "url": "https://github.com/ayufan-pine64/android-7.1/releases/download/0.3.10/android-7.1-pine-a64-tv-v0.3.10-r66.img.gz",
+       "checksumType": "md5",
+       "checksum": "c4cc29d27903913b6c2b2a93a15a289f",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Android 6.0",
+   "logo": "android_6.png",
+   "description": "This build is for HDMI Video Output and optimized on Gigabit Ethernet parameter and improved on its connectivity",
+   "instructions": null,
+   "instructionsUrl": null,
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#Android_6.x",
+   "versions": [
+    {
+     "version": "20170112",
+     "images": [
+      {
+       "url": "https://web.archive.org/web/20191115022024id_/http://files.pine64.org/os/android/android-ver6.0-20170112-pine64-8GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "ac89a7938add59cfbb6355d372afd644",
+       "recommendedDriveSize": 7700000000
+      },
+      {
+       "url": "https://web.archive.org/web/20191115022158id_/http://files.pine64.org/os/android/android-ver6.0-20170112-pine64-16GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "03a02d77b5ebc3f97cab7ffa9df3c229",
+       "recommendedDriveSize": 15000000000
+      },
+      {
+       "url": "https://web.archive.org/web/20191115022013id_/http://files.pine64.org/os/android/android-ver6.0-20170112-pine64-32GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "d54c79f9d71a4748708de85ab01dc610",
+       "recommendedDriveSize": 31000000000
+      },
+      {
+       "url": "https://web.archive.org/web/20191115022009id_/http://files.pine64.org/os/android/android-ver6.0-20170112-pine64-64GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "c89596f8b5a265bfee567f8ec899697e",
+       "recommendedDriveSize": 63000000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Xenial Minimal Image",
+   "logo": "penguin.png",
+   "description": "This is the latest Xenial 16.04 minimal image provided by ayufan based on longsleep base image. This is just a base image however Desktop Environment can be manually installed",
+   "instructions": "Username: pine64\nPassword: pine64\n\nThis image also includes other config tools found in /usr/local/sbin/ like resize_rootfs.sh and install_desktop.sh",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#Xenial_Minimal_Image",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#Xenial_Minimal_Image",
+   "versions": [
+    {
+     "version": "0.6.2-77",
+     "images": [
+      {
+       "url": "https://github.com/ayufan-pine64/linux-build/releases/download/0.6.2/xenial-minimal-pine64-bspkernel-0.6.2-77.img.xz",
+       "checksumType": "md5",
+       "checksum": "d76a477b6a815a13a60961d9c6bc630a",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "openSUSE Base Image",
+   "logo": "opensuse.png",
+   "description": "This is the latest openSUSE build based on longsleep's kernel contributed by Terra854. This is just a base image however Desktop Environment can be manually installed",
+   "instructions": "Username: pine64\nPassword: pine64linux\nRoot Password: pine64root\n\nExecute sudo /usr/local/sbin/pine64-config.sh to install Desktop Environment.\n\nThis image also includes other config tools found in /usr/local/sbin/.",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#openSUSE_Base_Image",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#openSUSE_Base_Image",
+   "versions": [
+    {
+     "version": "Tumbleweed JeOS (rolling)",
+     "images": [
+      {
+       "url": "https://download.opensuse.org/repositories/devel:/ARM:/Factory:/Contrib:/Pine64/images/openSUSE-Tumbleweed-ARM-JeOS-pine64.aarch64.raw.xz",
+       "checksumType": "sha256",
+       "checksum": "a382c5120fcb690138f61be3865fa8856434097a1639801bea1da3026c92bb09",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Q4OS",
+   "logo": "q4os.png",
+   "description": "Q4OS is advertised as a 'fast and powerful operating system based on the latest technologies while offering highly productive desktop environment'",
+   "instructions": "Username: adminq\nPassword: adminq",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#Q4OS",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#Q4OS",
+   "versions": [
+    {
+     "version": "2.4-r3",
+     "images": [
+      {
+       "url": "https://downloads.sourceforge.net/project/q4os/depreciated/q4os-2-scorpion/q4os-2.4-pine64.r3.zip",
+       "checksumType": "md5",
+       "checksum": "f82482c0f72fbf9a2ade04cf98ef22ec",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DietPi",
+   "logo": "dietpi.png",
+   "description": "DietPi is a lightweight linux distribution of Debian Jessie",
+   "instructions": "Username: root\nPassword: dietpi\n\nTo update to the newest uboot, kernel and fixes use scripts found in /usr/local/sbin/.",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#DietPi",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#DietPi",
+   "versions": [
+    {
+     "version": "current (Trixie)",
+     "images": [
+      {
+       "url": "https://dietpi.com/downloads/images/DietPi_PINEA64-ARMv8-Trixie.img.xz",
+       "checksumType": "sha256",
+       "checksum": "22dc19bad5045a8f16f296f87446c8d39406c81a44623037c33bbab5adb142b9",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LibreELEC(KODI)",
+   "logo": "libreelec.png",
+   "description": "Nightly Build LibreELEC(KODI)",
+   "instructions": "",
+   "instructionsUrl": "https://wiki.pine64.org/index.php/Pine_A64_Software_Release#LibreELEC.28KODI.29",
+   "releaseNotesUrl": "https://wiki.pine64.org/index.php/Pine_A64_Software_Release#LibreELEC.28KODI.29",
+   "versions": [
+    {
+     "version": "12.2.1",
+     "images": [
+      {
+       "url": "https://releases.libreelec.tv/LibreELEC-A64.aarch64-12.2.1-pine64-plus.img.gz",
+       "checksumType": "sha256",
+       "checksum": "16b293aafffcd25c9d5e7e451cddad4dd55dba5af53f09f6cbd488d13655bfdc",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NEMS Linux",
+   "logo": "nems.jpg",
+   "description": "NEMS stands for \"Nagios Enterprise Monitoring Server\" and it is a modern pre-configured, customized and ready-to-deploy Nagios Core image designed to run on low-cost micro computers.",
+   "instructions": "Username: nemsadmin\nPassword: nemsadmin",
+   "instructionsUrl": "https://wiki.pine64.org/index.php/Pine_A64_Software_Release#NEMS_Linux",
+   "releaseNotesUrl": "https://wiki.pine64.org/index.php/Pine_A64_Software_Release#NEMS_Linux",
+   "versions": [
+    {
+     "version": "ver 1.5-Build 1",
+     "images": [
+      {
+       "url": "http://files.pine64.org/os/pine-a64/nems/NEMS_v1.5-Pine64-Build1.zip",
+       "checksumType": "md5",
+       "checksum": "ac508549a829021491cfa23aeb18a063",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "openHAB 2",
+   "logo": "openhab.png",
+   "description": "The image is based on the official Xenial Base Image by longsleep and the openHABian project",
+   "instructions": "1. Once flashing completed, insert the MicroSD card into the PINE64.\n2. Connect Ethernet and power ON PINE64. On 1st boot, it might take over 15 minutes for openHABian to initialized. Once initialized, the display will be off.\n3. Reboot the PINE64.\n4. Then, go to http://openhabianpine64:8080/ or http://&lt;pine64_ip&gt;:8080/ on your PC web browser. (&lt;pine64_ip&gt; can be obtained by Login to PINE64 and execute \"ifconfig\").\n\nUsername: openhabian\nPassword: openhabian\n\nVisit <a href=\"http://docs.openhab.org/\">openHAB</a> to get started.",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#openHAB_2",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#openHAB_2",
+   "versions": [
+    {
+     "version": "v1.3",
+     "images": [
+      {
+       "url": "https://github.com/openhab/openhabian/releases/download/v1.3/openhabianpine64-xenial-201706161506-git7ff273e-crcadda6dbb.img.xz",
+       "checksumType": "md5",
+       "checksum": "b26475406317c7e6a4f7eff705b67d39",
+       "recommendedDriveSize": 3700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "motionEyeOS",
+   "logo": "motioneyeos.png",
+   "description": "motionEyeOS is a Linux distribution that turns a single-board computer into a video surveillance system",
+   "instructions": "Username: admin\nPassword:",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#motionEyeOS",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#motionEyeOS",
+   "versions": [
+    {
+     "version": "20180627",
+     "images": [
+      {
+       "url": "https://github.com/ccrisan/motioneyeos/releases/download/20180627/motioneyeos-pine64-20180627.img.xz",
+       "checksumType": "md5",
+       "checksum": "17c46387b6ca08cc5d0e56fe73d737b5",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Remix OS 2.0 [DISCONTINUED]",
+   "logo": "remix_os.png",
+   "description": "Remix OS combines the productive power of PC with full access to the Android app and game ecosystem",
+   "instructions": null,
+   "instructionsUrl": null,
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pine_A64_Software_Release#Remix_OS",
+   "versions": [
+    {
+     "version": "20170105",
+     "images": [
+      {
+       "url": "https://web.archive.org/web/20191115021138id_/http://files.pine64.org/os/remix/remix-v2.0-20170105-pine64-8GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "77e499df8bff9a39f9c58e04877a41b5",
+       "recommendedDriveSize": 7700000000
+      },
+      {
+       "url": "https://web.archive.org/web/20191115021144id_/http://files.pine64.org/os/remix/remix-v2.0-20170105-pine64-16GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "cf65049da13a4ad8ba6d4bc19d97fb35",
+       "recommendedDriveSize": 15000000000
+      },
+      {
+       "url": "https://web.archive.org/web/20191115021138id_/http://files.pine64.org/os/remix/remix-v2.0-20170105-pine64-32GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "e1ca0d611307b5657bbfd73e4825c83d",
+       "recommendedDriveSize": 31000000000
+      },
+      {
+       "url": "https://web.archive.org/web/20191115021623id_/http://files.pine64.org/os/remix/remix-v2.0-20170105-pine64-64GB.img.gz",
+       "checksumType": "md5",
+       "checksum": "d6988832ddb5790ea2fc4dee3cb6ccd9",
+       "recommendedDriveSize": 63000000000
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

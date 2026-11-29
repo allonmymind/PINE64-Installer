@@ -1,0 +1,214 @@
+{
+ "os": [
+  {
+   "name": "Xenial Mate (Pinebook microSD)",
+   "logo": "mate.png",
+   "description": "This is a build with Dekstop Environment provided by ayufan based on longsleep and Sunxi community works",
+   "instructions": "Username: pine64\nPassword: pine64\n\nThis image also includes other config tools found in /usr/local/sbin/ like resize_rootfs.sh and pine64_install_to_emmc.sh",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#Xenial_Mate",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#Xenial_Mate",
+   "versions": [
+    {
+     "version": "0.6.2-77",
+     "images": [
+      {
+       "url": "https://github.com/ayufan-pine64/linux-build/releases/download/0.6.2/xenial-mate-pinebook-bspkernel-0.6.2-77.img.xz",
+       "checksumType": "md5",
+       "checksum": "f7648c0a476f9b45356919f6ce5bac7c",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Android 7.1 (Pinebook microSD)",
+   "logo": "android.png",
+   "description": "This build is for SD Card boot. Thanks to ayufan for building this image",
+   "instructions": "On 1st boot, it might take around 5 minutes to initialized.",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#Android_7.x",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#Android_7.x",
+   "versions": [
+    {
+     "version": "v0.3.10-r66",
+     "images": [
+      {
+       "url": "https://github.com/ayufan-pine64/android-7.1/releases/download/0.3.10/android-7.1-pine-a64-pinebook-v0.3.10-r66.img.gz",
+       "checksumType": "md5",
+       "checksum": "7f23d46c968658686844753099e079e1",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Android 6.0 (Pinebook microSD to eMMC)",
+   "logo": "android_6.png",
+   "description": "THIS IS FOR eMMC!!!",
+   "instructions": "1. Once flashing completed, insert the MicroSD card into the Pinebook.\n2. Power ON the Pinebook and wait for it to install the OS into the Pinebook eMMC (might take more than 10 minutes). Once completed, the Pinebook will shutdown.\n3. Remove the MicroSD card from Pinebook.\n4. Power ON the Pinebook.",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#Android_6.x_eMMC",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#Android_6.x_eMMC",
+   "versions": [
+    {
+     "version": "20170605",
+     "images": [
+      {
+       "url": "http://files.pine64.org/os/Pinebook/android/android-ver6.0.1-rooted-20170605-pinebook-sd2emmc-lpddr3.img.xz",
+       "checksumType": "md5",
+       "checksum": "c99bf459c6724ba73f12c532e87a8ba5",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Xenial Minimal Image (Pinebook microSD)",
+   "logo": "penguin.png",
+   "description": "This is the latest Xenial 16.04 minimal image provided by ayufan based on longsleep base image. This is just a base image however Desktop Environment can be manually installed",
+   "instructions": "Username: pine64\nPassword: pine64\n\nThis image also includes other config tools found in /usr/local/sbin/ like resize_rootfs.sh, install_desktop.sh and pine64_install_to_emmc.sh",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#Xenial_Minimal_Image",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#Xenial_Minimal_Image",
+   "versions": [
+    {
+     "version": "0.6.2-77",
+     "images": [
+      {
+       "url": "https://github.com/ayufan-pine64/linux-build/releases/download/0.6.2/xenial-minimal-pinebook-bspkernel-0.6.2-77.img.xz",
+       "checksumType": "md5",
+       "checksum": "747f0833dd35969de499d081009ed7ae",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Arch Linux mainline XFCE",
+   "logo": "archlinux.png",
+   "description": "Arch Linux mainline with XFCE GUI by anarsoul",
+   "instructions": "Username: alarm\nPassword: alarm\n\nUsername: root\nPassword: root",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#Arch_Linux_mainline_XFCE",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#Arch_Linux_mainline_XFCE",
+   "versions": [
+    {
+     "version": "20181104",
+     "images": [
+      {
+       "url": "https://github.com/anarsoul/linux-build/releases/download/20181104/archlinux-xfce-pinebook-20181104.img.xz",
+       "checksumType": "md5",
+       "checksum": "dd25d4380f84e311f59282a591d3502e",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Q4OS (Pinebook microSD)",
+   "logo": "q4os.png",
+   "description": "This build is for SD Card boot. Q4OS is advertised as a 'fast and powerful operating system based on the latest technologies while offering highly productive desktop environment'",
+   "instructions": "1. Once flashing completed, insert the MicroSD card into the Pinebook.\n2. Power ON the Pinebook and enjoy Q4OS.\n\nUsername: adminq\nPassword: adminq",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#Q4OS",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#Q4OS",
+   "versions": [
+    {
+     "version": "2.7-r5",
+     "images": [
+      {
+       "url": "https://downloads.sourceforge.net/project/q4os/depreciated/q4os-2-scorpion/q4os-2.7-pinebook.r5.zip",
+       "checksumType": "md5",
+       "checksum": "5e5db6989a90e3fc0a87faafb4209ef5",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "i3 (Pinebook microSD)",
+   "logo": "i3.png",
+   "description": "This is the i3 image provided by ayufan. i3 is a tiling window manager, completely written from scratch.",
+   "instructions": "Username: pine64\nPassword: pine64\n\nVisit <a href=\"http://i3wm.org/\">i3 website</a> for details.",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#i3",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#i3",
+   "versions": [
+    {
+     "version": "0.6.2-77",
+     "images": [
+      {
+       "url": "https://github.com/ayufan-pine64/linux-build/releases/download/0.6.2/xenial-i3-pinebook-bspkernel-0.6.2-77.img.xz",
+       "checksumType": "md5",
+       "checksum": "11d8f75be9a1b337a27041a9ee7b55a6",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DietPi Community Build Image (Pinebook microSD)",
+   "logo": "dietpi.png",
+   "description": "DietPi Community Build is a lightweight linux distribution of Debian Stretch",
+   "instructions": "Username: root\nPassword: dietpi",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#DietPi_Community_Build_Image_.5BmicroSD_boot.5D",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#DietPi_Community_Build_Image_.5BmicroSD_boot.5D",
+   "versions": [
+    {
+     "version": "current (Trixie)",
+     "images": [
+      {
+       "url": "https://dietpi.com/downloads/images/DietPi_Pinebook-ARMv8-Trixie.img.xz",
+       "checksumType": "sha256",
+       "checksum": "fdf5e02bde94fe1a591bbf52d4dffff6627e8af36ee9bbdc8430f9fd20ceb1d0",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Manjaro KDE ARM Community Build Image (Pinebook microSD)",
+   "logo": "manjaro.png",
+   "description": "Manjaro ARM is a user-friendly GNU/Linux distribution based on the independently developed Arch Linux [microSD boot]",
+   "instructions": "Username: manjaro\nPassword:manjaro\n\nVisit <a href=\"https://forum.manjaro.org/tags/manjaroarm\">Manjaro Forum website</a> for details.",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#Manjaro_KDE_ARM_Community_Build_Image_.5BmicroSD_Boot.5D_.5Bpreview3.5D",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/Pinebook_Software_Release#Manjaro_KDE_ARM_Community_Build_Image_.5BmicroSD_Boot.5D_.5Bpreview3.5D",
+   "versions": [
+    {
+     "version": "22.06",
+     "images": [
+      {
+       "url": "https://github.com/manjaro-arm/pinebook-images/releases/download/22.06/Manjaro-ARM-kde-plasma-pinebook-22.06.img.xz",
+       "checksumType": "sha1",
+       "checksum": "31fb9f23b638df275c1572f14b5f7b2f9dfb5186",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NetBSD Community Build Image (Pinebook microSD)",
+   "logo": "netbsd.png",
+   "description": "NetBSD is a free, fast, secure, and highly portable Unix-like Open Source operating system [microSD boot]",
+   "instructions": "Username: root\nPassword: [none]\n\nVisit <a href=\"https://www.netbsd.org//\">NetBSD website</a> for details.",
+   "instructionsUrl": "http://wiki.pine64.org/index.php/1080P_Pinebook_Software_Release#NetBSD",
+   "releaseNotesUrl": "http://wiki.pine64.org/index.php/1080P_Pinebook_Software_Release#NetBSD",
+   "versions": [
+    {
+     "version": "10.2",
+     "images": [
+      {
+       "url": "https://nycdn.netbsd.org/pub/arm/NetBSD-10.2-release/NetBSD-10-aarch64--pinebook.img.gz",
+       "checksumType": "sha256",
+       "checksum": "34020f31bcd1173b5364605d97a900bd2465a5df107a0f8d081d0c3b7b3a47bc",
+       "recommendedDriveSize": 7700000000
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
