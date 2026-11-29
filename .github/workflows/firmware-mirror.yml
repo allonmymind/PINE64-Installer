@@ -1,0 +1,72 @@
+name: Mirror firmware archive to release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  TAG: firmware-archive-2026.11.29
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Mirror all files from tools/firmware-manifest.tsv
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -u
+          REPO="${{ github.repository }}"
+          # create the release if it does not exist yet
+          gh release view "$TAG" >/dev/null 2>&1 || \
+            gh release create "$TAG" --title "Firmware archive (2026-11-29 snapshot)" \
+              --notes "Snapshot mirror of every image in the restored PINE64 Installer catalog. SHA256SUMS.txt holds per-file checksums. The one file over GitHub's 2 GiB asset limit, NEMS_v1.5-Pine64-Build1.zip, is stored split as .part1/.part2 — rejoin with: cat NEMS_v1.5-Pine64-Build1.zip.part1 NEMS_v1.5-Pine64-Build1.zip.part2 > NEMS_v1.5-Pine64-Build1.zip"
+          # seed manifest + existing-asset map for resumability
+          rm -f SHA256SUMS.txt
+          gh release download "$TAG" -p SHA256SUMS.txt -O SHA256SUMS.txt 2>/dev/null || touch SHA256SUMS.txt
+          gh api "repos/$REPO/releases/tags/$TAG" --jq '.assets[] | "\(.name) \(.size)"' > existing.txt || true
+          cat existing.txt
+          have() { grep -q "^$1 $2\$" existing.txt; }
+          PART=1572864000
+          while IFS=$'\t' read -r asset size split url; do
+            if [ "$split" = "SPLIT" ]; then
+              p2=$((size - PART))
+              if have "$asset.part1" "$PART" && have "$asset.part2" "$p2"; then
+                echo "SKIP $asset (parts present)"; continue
+              fi
+            else
+              if have "$asset" "$size"; then
+                echo "SKIP $asset (present)"; continue
+              fi
+            fi
+            echo "=== $asset ($size bytes) from $url"
+            curl -sL --retry 3 --retry-delay 5 --max-time 3000 -o dl.bin "$url"
+            actual=$(stat -c%s dl.bin)
+            if [ "$actual" != "$size" ]; then
+              echo "SIZE MISMATCH for $asset: got $actual want $size — skipping"; rm -f dl.bin; continue
+            fi
+            sha=$(sha256sum dl.bin | cut -d' ' -f1)
+            grep -v "  $asset\$" SHA256SUMS.txt > tmp.txt || true
+            mv tmp.txt SHA256SUMS.txt
+            echo "$sha  $asset" >> SHA256SUMS.txt
+            if [ "$split" = "SPLIT" ]; then
+              split -b "$PART" dl.bin "$asset.part"
+              mv "$asset.partaa" "$asset.part1"; mv "$asset.partab" "$asset.part2"
+              gh release upload "$TAG" "$asset.part1" "$asset.part2" --clobber
+              rm -f "$asset.part1" "$asset.part2"
+            else
+              mv dl.bin "$asset"
+              gh release upload "$TAG" "$asset" --clobber
+              rm -f "$asset"
+            fi
+            rm -f dl.bin
+            gh release upload "$TAG" SHA256SUMS.txt --clobber
+            gh api "repos/$REPO/releases/tags/$TAG" --jq '.assets[] | "\(.name) \(.size)"' > existing.txt || true
+          done < tools/firmware-manifest.tsv
+          echo "=== final asset list:"
+          gh api "repos/$REPO/releases/tags/$TAG" --jq '.assets[] | "\(.name) \(.size)"'
