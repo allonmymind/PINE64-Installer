@@ -1,3 +1,12 @@
 {
- "boards": []
+ "boards": [
+  {
+   "name": "PINE A64+ (1GB/2GB)",
+   "os": "default/pine_a64_1_2gb.json"
+  },
+  {
+   "name": "PINEBOOK",
+   "os": "default/pinebook.json"
+  }
+ ]
 }
