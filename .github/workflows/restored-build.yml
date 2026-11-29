@@ -1,0 +1,41 @@
+name: Build restored Windows portable
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install p7zip
+        run: sudo apt-get update && sudo apt-get install -y p7zip-full
+
+      - name: Download official installer (v2.0.0-beta.3)
+        run: curl -sL --retry 3 -o win.exe https://github.com/pine64dev/PINE64-Installer/releases/download/v2.0.0-beta.3/pine64-installer-2.0.0-beta.3-win32-x86.exe
+
+      - name: Extract NSIS payload
+        run: 7z x -y -onsis win.exe
+
+      - name: Patch app.asar catalog URLs
+        run: python3 tools/patch_asar.py nsis/resources/app.asar app-patched.asar
+
+      - name: Assemble portable build
+        run: |
+          mkdir portable
+          cp -r nsis/* portable/
+          rm -rf 'portable/$PLUGINSDIR' 'portable/Uninstall PINE64 Installer.exe.nsis'
+          cp app-patched.asar portable/resources/app.asar
+          cd portable && zip -qr ../pine64-installer-2.0.0-beta.3-restored-win32-x86-portable.zip . && cd ..
+          cp app-patched.asar app.asar
+
+      - name: Upload release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload v2.0.0-beta.3-restored.1 pine64-installer-2.0.0-beta.3-restored-win32-x86-portable.zip --clobber
+          gh release upload v2.0.0-beta.3-restored.1 app.asar --clobber
