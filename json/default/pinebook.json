@@ -12,7 +12,7 @@
      "version": "0.6.2-77",
      "images": [
       {
-       "url": "https://github.com/ayufan-pine64/linux-build/releases/download/0.6.2/xenial-mate-pinebook-bspkernel-0.6.2-77.img.xz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/xenial-mate-pinebook-bspkernel-0.6.2-77.img.xz",
        "checksumType": "md5",
        "checksum": "f7648c0a476f9b45356919f6ce5bac7c",
        "recommendedDriveSize": 7700000000
@@ -33,7 +33,7 @@
      "version": "v0.3.10-r66",
      "images": [
       {
-       "url": "https://github.com/ayufan-pine64/android-7.1/releases/download/0.3.10/android-7.1-pine-a64-pinebook-v0.3.10-r66.img.gz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/android-7.1-pine-a64-pinebook-v0.3.10-r66.img.gz",
        "checksumType": "md5",
        "checksum": "7f23d46c968658686844753099e079e1",
        "recommendedDriveSize": 7700000000
@@ -54,7 +54,7 @@
      "version": "20170605",
      "images": [
       {
-       "url": "http://files.pine64.org/os/Pinebook/android/android-ver6.0.1-rooted-20170605-pinebook-sd2emmc-lpddr3.img.xz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/android-ver6.0.1-rooted-20170605-pinebook-sd2emmc-lpddr3.img.xz",
        "checksumType": "md5",
        "checksum": "c99bf459c6724ba73f12c532e87a8ba5",
        "recommendedDriveSize": 7700000000
@@ -75,7 +75,7 @@
      "version": "0.6.2-77",
      "images": [
       {
-       "url": "https://github.com/ayufan-pine64/linux-build/releases/download/0.6.2/xenial-minimal-pinebook-bspkernel-0.6.2-77.img.xz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/xenial-minimal-pinebook-bspkernel-0.6.2-77.img.xz",
        "checksumType": "md5",
        "checksum": "747f0833dd35969de499d081009ed7ae",
        "recommendedDriveSize": 7700000000
@@ -96,7 +96,7 @@
      "version": "20181104",
      "images": [
       {
-       "url": "https://github.com/anarsoul/linux-build/releases/download/20181104/archlinux-xfce-pinebook-20181104.img.xz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/archlinux-xfce-pinebook-20181104.img.xz",
        "checksumType": "md5",
        "checksum": "dd25d4380f84e311f59282a591d3502e",
        "recommendedDriveSize": 7700000000
@@ -117,7 +117,7 @@
      "version": "2.7-r5",
      "images": [
       {
-       "url": "https://downloads.sourceforge.net/project/q4os/depreciated/q4os-2-scorpion/q4os-2.7-pinebook.r5.zip",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/q4os-2.7-pinebook.r5.zip",
        "checksumType": "md5",
        "checksum": "5e5db6989a90e3fc0a87faafb4209ef5",
        "recommendedDriveSize": 7700000000
@@ -138,7 +138,7 @@
      "version": "0.6.2-77",
      "images": [
       {
-       "url": "https://github.com/ayufan-pine64/linux-build/releases/download/0.6.2/xenial-i3-pinebook-bspkernel-0.6.2-77.img.xz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/xenial-i3-pinebook-bspkernel-0.6.2-77.img.xz",
        "checksumType": "md5",
        "checksum": "11d8f75be9a1b337a27041a9ee7b55a6",
        "recommendedDriveSize": 7700000000
@@ -159,7 +159,7 @@
      "version": "current (Trixie)",
      "images": [
       {
-       "url": "https://dietpi.com/downloads/images/DietPi_Pinebook-ARMv8-Trixie.img.xz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/DietPi_Pinebook-ARMv8-Trixie.img.xz",
        "checksumType": "sha256",
        "checksum": "fdf5e02bde94fe1a591bbf52d4dffff6627e8af36ee9bbdc8430f9fd20ceb1d0",
        "recommendedDriveSize": 7700000000
@@ -180,7 +180,7 @@
      "version": "22.06",
      "images": [
       {
-       "url": "https://github.com/manjaro-arm/pinebook-images/releases/download/22.06/Manjaro-ARM-kde-plasma-pinebook-22.06.img.xz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/Manjaro-ARM-kde-plasma-pinebook-22.06.img.xz",
        "checksumType": "sha1",
        "checksum": "31fb9f23b638df275c1572f14b5f7b2f9dfb5186",
        "recommendedDriveSize": 7700000000
@@ -201,7 +201,7 @@
      "version": "10.2",
      "images": [
       {
-       "url": "https://nycdn.netbsd.org/pub/arm/NetBSD-10.2-release/NetBSD-10-aarch64--pinebook.img.gz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/NetBSD-10-aarch64--pinebook.img.gz",
        "checksumType": "sha256",
        "checksum": "34020f31bcd1173b5364605d97a900bd2465a5df107a0f8d081d0c3b7b3a47bc",
        "recommendedDriveSize": 7700000000

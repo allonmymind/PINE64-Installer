@@ -12,7 +12,7 @@
      "version": "Trixie minimal (current)",
      "images": [
       {
-       "url": "https://dl.armbian.com/pine64/Trixie_current_minimal",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/Trixie_current_minimal",
        "recommendedDriveSize": 8000000000
       }
      ]
@@ -21,7 +21,7 @@
      "version": "Resolute XFCE (current)",
      "images": [
       {
-       "url": "https://dl.armbian.com/pine64/Resolute_current_xfce",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/Resolute_current_xfce",
        "recommendedDriveSize": 8000000000
       }
      ]
@@ -40,7 +40,7 @@
      "version": "Trixie",
      "images": [
       {
-       "url": "https://dietpi.com/downloads/images/DietPi_PINEA64-ARMv8-Trixie.img.xz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/DietPi_PINEA64-ARMv8-Trixie.img.xz",
        "checksumType": "sha256",
        "checksum": "22dc19bad5045a8f16f296f87446c8d39406c81a44623037c33bbab5adb142b9",
        "recommendedDriveSize": 8000000000
@@ -51,7 +51,7 @@
      "version": "Bookworm",
      "images": [
       {
-       "url": "https://dietpi.com/downloads/images/DietPi_PINEA64-ARMv8-Bookworm.img.xz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/DietPi_PINEA64-ARMv8-Bookworm.img.xz",
        "checksumType": "sha256",
        "checksum": "39a015a06b5ca4dd4d9cdf20f2b224e3c961f973b8551988b91fb9edcb73d21b",
        "recommendedDriveSize": 8000000000
@@ -72,7 +72,7 @@
      "version": "Trixie (stable)",
      "images": [
       {
-       "url": "https://ftp.freedombox.org/pub/freedombox/hardware/pine64-plus/stable/freedombox-trixie_pine64-plus-arm64.img.xz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/freedombox-trixie_pine64-plus-arm64.img.xz",
        "recommendedDriveSize": 8000000000
       }
      ]
@@ -91,13 +91,13 @@
      "version": "12.2.1",
      "images": [
       {
-       "url": "https://releases.libreelec.tv/LibreELEC-A64.aarch64-12.2.1-pine64-plus.img.gz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/LibreELEC-A64.aarch64-12.2.1-pine64-plus.img.gz",
        "checksumType": "sha256",
        "checksum": "16b293aafffcd25c9d5e7e451cddad4dd55dba5af53f09f6cbd488d13655bfdc",
        "recommendedDriveSize": 8000000000
       },
       {
-       "url": "https://releases.libreelec.tv/LibreELEC-A64.aarch64-12.2.1-pine64.img.gz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/LibreELEC-A64.aarch64-12.2.1-pine64.img.gz",
        "checksumType": "sha256",
        "checksum": "1a8943287aa82e075e46bccb070f01a3ef81a120f5b3b091df2242c863122927",
        "recommendedDriveSize": 8000000000
@@ -118,7 +118,7 @@
      "version": "20200606",
      "images": [
       {
-       "url": "https://github.com/motioneye-project/motioneyeos/releases/download/20200606/motioneyeos-pine64-20200606.img.xz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/motioneyeos-pine64-20200606.img.xz",
        "recommendedDriveSize": 8000000000
       }
      ]
@@ -156,7 +156,7 @@
      "version": "Tumbleweed JeOS",
      "images": [
       {
-       "url": "https://download.opensuse.org/repositories/devel:/ARM:/Factory:/Contrib:/Pine64/images/openSUSE-Tumbleweed-ARM-JeOS-pine64.aarch64.raw.xz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/openSUSE-Tumbleweed-ARM-JeOS-pine64.aarch64.raw.xz",
        "checksumType": "sha256",
        "checksum": "a382c5120fcb690138f61be3865fa8856434097a1639801bea1da3026c92bb09",
        "recommendedDriveSize": 8000000000
@@ -177,7 +177,7 @@
      "version": "25.12.6",
      "images": [
       {
-       "url": "https://downloads.openwrt.org/releases/25.12.6/targets/sunxi/cortexa53/openwrt-25.12.6-sunxi-cortexa53-pine64_pine64-plus-squashfs-sdcard.img.gz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/openwrt-25.12.6-sunxi-cortexa53-pine64_pine64-plus-squashfs-sdcard.img.gz",
        "checksumType": "sha256",
        "checksum": "da109d53368ff0d0f0219f532690d16f8138e6087851975592b4da698334b62c",
        "recommendedDriveSize": 8000000000
@@ -198,7 +198,7 @@
      "version": "10.2",
      "images": [
       {
-       "url": "https://nycdn.netbsd.org/pub/arm/NetBSD-10.2-release/NetBSD-10-aarch64--pine64.img.gz",
+       "url": "https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/NetBSD-10-aarch64--pine64.img.gz",
        "recommendedDriveSize": 8000000000
       }
      ]
