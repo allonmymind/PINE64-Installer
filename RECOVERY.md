@@ -84,3 +84,30 @@ Sections dropped during reconstruction:
 - pine_a64 / AOSC: AOSC publishes no Pine A64-specific image (downloads page lists only generic aarch64 builds).
 - pine_a64 / Arch Linux ARM: Install uses the generic ArchLinuxARM-aarch64 rootfs tarball plus separate bootloader files; no board-specific image file exists.
 - pine_a64 / Debian: Debian only offers two-part concatenable netboot installer pieces (firmware + partition images), not a single flashable board image.
+
+## Catalog repoint to firmware archive (2026-12-04)
+
+All 6 device catalogs (`json/default/*.json`) now point at the archived Release
+instead of the original upstream URLs, so the installer no longer depends on
+mirrors that have already gone away (the files.pine64.org catalog tree,
+dl.fail.pp.ua, various project hosts).
+
+- 94 of 97 image URLs repointed to
+  `https://github.com/allonmymind/PINE64-Installer/releases/download/firmware-archive-2026.11.29/<asset-name>`
+  (pine_a64_1_2gb: 21, pine_a64_1_2gb_lcd: 11, pine_a64_512mb: 11,
+  pinebook: 10, rock64: 37, sopine: 4).
+- 3 URLs kept their original address — `NEMS_v1.5-Pine64-Build1.zip`, one slot
+  in each A64-family catalog: the file is 2.86 GB, over GitHub's 2 GiB
+  per-asset limit, so the Release holds it as `.part1` (1,572,864,000 B) +
+  `.part2` (1,286,654,051 B) and the installer cannot assemble split volumes.
+  The split backup is for manual recovery only:
+  `cat NEMS_v1.5-Pine64-Build1.zip.part1 NEMS_v1.5-Pine64-Build1.zip.part2 > NEMS_v1.5-Pine64-Build1.zip`,
+  then verify sha256 against the Release's SHA256SUMS.txt. The original
+  files.pine64.org URL was re-checked live (range-GET 206) on 2026-12-04.
+- `NEMS_v1.5-Rock64-Build2.zip` (1.4 GB, single asset) WAS repointed.
+- Checksums (`checksum`/`checksumType`) unchanged — the archived files are
+  byte-identical to the verified originals.
+- Verification 2026-12-04: all 76 distinct repointed URLs return HTTP 206 on
+  range-GET (after following the github.com redirect to the release asset);
+  both NEMS original URLs return 206; GitHub Pages serves the updated JSONs
+  with the new URLs in place. Commit 65e728dd13ccb975273fce484c39b0c85c9e0aa0.
